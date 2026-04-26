@@ -1,0 +1,22 @@
+{
+  "scenes": [
+    {
+      "scene_id": 1,
+      "location": "ABANDONED WAREHOUSE",
+      "time_of_day": "NIGHT",
+      "mood": "TENSE",
+      "risk": "HIGH",
+
+      "motion": "WALK",
+      "held_prop": "pipe",
+
+      "camera": {
+        "angle": "WIDE",
+        "movement": "STATIC"
+      },
+
+      "characters": ["Alex"],
+      "props": ["pipe"]
+    }
+  ]
+}

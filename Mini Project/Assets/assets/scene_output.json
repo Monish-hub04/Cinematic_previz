@@ -1,0 +1,57 @@
+{
+    "script_metadata": {
+        "total_scenes": 2,
+        "unique_locations": [
+            "STREET",
+            "ROOM"
+        ],
+        "scene_types": [
+            "EXT",
+            "INT"
+        ]
+    },
+    "scenes": [
+        {
+            "scene_id": 1,
+            "scene_type": "INT",
+            "location": "ROOM",
+            "time": "NIGHT",
+            "characters": [
+                "John"
+            ],
+            "dialogue": [
+                {
+                    "speaker": "JOHN",
+                    "line": "I can\u2019t stay here."
+                }
+            ],
+            "actions": [
+                "Mary closes the door."
+            ],
+            "props": [
+                "door"
+            ]
+        },
+        {
+            "scene_id": 2,
+            "scene_type": "EXT",
+            "location": "STREET",
+            "time": "DAY",
+            "characters": [
+                "Alex"
+            ],
+            "dialogue": [
+                {
+                    "speaker": "ALEX",
+                    "line": "The bus is late."
+                }
+            ],
+            "actions": [
+                "Cars move fast."
+            ],
+            "props": [
+                "cars"
+            ]
+        }
+    ]
+}
